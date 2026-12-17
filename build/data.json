@@ -1,0 +1,1632 @@
+{
+ "cities": [
+  {
+   "id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "Bangalore",
+   "slug": "bangalore",
+   "state": "Karnataka"
+  },
+  {
+   "id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "Delhi",
+   "slug": "delhi",
+   "state": "Delhi"
+  },
+  {
+   "id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "Gurgaon",
+   "slug": "gurgaon",
+   "state": "Haryana"
+  },
+  {
+   "id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "Noida",
+   "slug": "noida",
+   "state": "Uttar Pradesh"
+  },
+  {
+   "id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "Pune",
+   "slug": "pune",
+   "state": "Maharashtra"
+  }
+ ],
+ "services": [
+  {
+   "id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "name": "House Maid",
+   "slug": "maid-service",
+   "short_desc": "Cleaning, mopping, dishes and laundry",
+   "sort_order": 1
+  },
+  {
+   "id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "name": "Cook",
+   "slug": "cook",
+   "short_desc": "Home-style meals, veg or non-veg",
+   "sort_order": 2
+  },
+  {
+   "id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "name": "All-Rounder",
+   "slug": "all-rounder",
+   "short_desc": "Cooking + cleaning + odd jobs",
+   "sort_order": 3
+  },
+  {
+   "id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "name": "Babysitter",
+   "slug": "babysitter",
+   "short_desc": "Trained help for your little ones",
+   "sort_order": 4
+  },
+  {
+   "id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "name": "Japa Maid",
+   "slug": "japa-maid",
+   "short_desc": "Newborn and new-mother care",
+   "sort_order": 5
+  },
+  {
+   "id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "name": "Elderly Care",
+   "slug": "elderly-care",
+   "short_desc": "Caring support for elders at home",
+   "sort_order": 6
+  }
+ ],
+ "plans": [
+  {
+   "id": "1d42ff04-b0a8-451c-8de6-493397938a17",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "470c65e7-9e60-4d1e-ae33-2890a2329a38",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "8636ecd2-f854-4976-ac26-8ab3ca1d8a57",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "d876b7a5-1d39-4569-ba3b-dbe6871f68e5",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "a1d8095e-1c26-4557-8ae2-18312d61fa0b",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "f2e90d3c-ff21-4c84-9c53-c1064623499d",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "eecd093a-27ff-4272-aec9-260ee0f6d812",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "76fffdb8-17b2-4146-b5de-a8cecf71d02b",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "c5851f58-9d84-445f-9ee5-60e233275df8",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "e213422c-6fd3-423e-8a50-f552f870936b",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "6c5dbacb-e0e1-4494-80a9-537a1a5c430a",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "9e0e8380-86eb-471e-b409-4a191322eb93",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "eadca461-d437-4a31-8343-ee108b2505ec",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "c43ae533-d199-4064-bdbe-ccf500ef9a3a",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "a9477c5a-986a-41a4-a6a0-f3c7dc3614b2",
+   "service_id": "81a15e0a-a003-4149-97e1-811d2ac23cb7",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "cb93862f-fbcb-4f8c-800b-206b0001e063",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "8fe88654-3f24-491b-8a4f-036067022782",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "07419261-63f6-4307-bfa4-a94c2db9e99e",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "32b83028-97d6-4be1-bf66-08f78ea17cc9",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "1a5821e9-e465-4753-ad2f-e1fa9da5290c",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "47d95d1f-e2b9-40b5-aa9e-ec4bf1210b54",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "b0aa03a1-6f57-4e43-8891-64f4100ebfee",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "bcc4fb6e-0806-42d4-8b0b-37b086844cf6",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "54784f1b-0b09-415b-828b-f91b144bdc21",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "9ed19925-2a72-4263-8c94-beb7b5eefe82",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "7c7ad800-d486-43e8-8a23-12d68f9e7369",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "60f473f2-87ad-4185-b4b7-6be4ac5e917e",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "dd43331e-5e5b-44b3-afc0-5f710d346830",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "af12d007-280c-468a-bad7-df79a71904c6",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "9e06e900-32b1-4bf2-b0ff-38f50a872d4b",
+   "service_id": "1d4b2ceb-1476-43f2-a240-10ff7c09b0fb",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "86100b43-1da1-4923-bfa1-2221c4d4fc6a",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "9aa54d0e-c86b-4089-b983-00588495d2f2",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "019eeb3d-564b-4fec-b2f5-aa1a9070a569",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "99a6b730-35dd-4d4d-b359-05e7c84a0b9f",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "fdabc154-5ecf-44ba-ba64-558832a85824",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "7333a4f2-aed5-42d8-9bd9-60bb1ee3d751",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "1d2905f2-86a7-4a54-80cc-14f6fe704c43",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "00ca9969-9194-4d81-99ec-b76677e9dc64",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "c443d971-e129-4383-b43c-a31e90876fd6",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "901ef085-6f57-4c62-addf-6af4d832a222",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "e37a6e8d-2221-4b2c-8330-9949fd883b3a",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "d5d1d172-6b4c-448e-8459-0a9f6a989afa",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "4039ab3c-23d2-4ba4-8586-c7508849f7e0",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "d23a878a-a600-4e8b-a7b3-3ff1f2080f44",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "2abc071c-d7c8-44f6-aaca-068cbdcf24b1",
+   "service_id": "9f7007d9-43f1-435c-ad94-a109c5885c95",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "13329003-1af9-404b-946e-a06b6f2c4c7a",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "75836a0a-8808-4c85-abc7-814ae82575e1",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "e4d1fa56-c800-44d1-8b79-54b1d8cf79a8",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "b36efad7-2c53-4a98-a9cc-a40ddde309ec",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "bc976c03-b411-417b-b012-bcb35652ddcc",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "7809558d-2b99-407a-b2df-5696ee3a789f",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "04f276ca-0e8e-45f2-92ea-cd3da9bbfb73",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "4a2f2a00-0e47-4b3e-bb27-795b9f5bbb4b",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "c95065b8-822f-4395-8a9b-98adbf0b710b",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "7384cb12-5743-4288-9f40-279ea361dbd5",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "3b664d59-f684-4a53-b593-4eef4184e425",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "e127c3cf-dbe9-43ae-a5cd-f32c1e1206a7",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "51fa9e47-170b-455f-ac10-f3a9b7b023f6",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "93f8c874-6768-46a0-bd7d-ec7a2e885420",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "aba5d1d6-39e1-4869-83f5-28774a79706a",
+   "service_id": "4bdd2a11-b79f-40f3-9b43-1d31ef6aa154",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "37db3bfe-7315-4395-b807-337887901e70",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "4f0564bc-8c67-4767-a357-ac27a677bf14",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "51cb8321-ed88-4212-acf6-49dbb9ccc82d",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "b9163285-b026-4dc4-a37c-643ff21456d6",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "8b8c4b69-e13f-4599-b1ff-98b860475fb4",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "8c4feda5-976e-4736-80b8-d21651b4abf9",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "e74f9de8-a7e9-45b3-812a-e4ee516b216b",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "5c4774e3-6547-4161-b1b5-fb66cde0e550",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "af3648bd-c185-42ad-b809-422a95edb39b",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "c5dd67ce-b7ec-4f48-b8eb-8dd64d4b2b42",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "1f9d77df-94ce-44f5-bd01-38eefa4158cd",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "732e244e-74a0-4dfc-b00b-e625651affcb",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "b49cf793-7ab9-4584-932b-18e2b1ef8c37",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "1d184d14-32a1-4561-8642-b360e52dac10",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "183fc40f-56e7-446d-84d2-e3adfd4afd2d",
+   "service_id": "79dd3845-c58d-40cc-af40-319a804bde67",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "5be398e6-4084-4b41-92d8-954152efadd4",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "93dfa8ee-7321-476c-bbf5-9926cd08f4c6",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "bad9b9c6-9fcb-4446-97fd-4a9e417d8b60",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "161ce127-cbf7-4351-bbf4-b6fb196221e6",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "d912887f-f6f1-427a-8bbe-5e4b195defda",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "Part-time",
+   "shift": "part_time",
+   "hours_per_day": 4,
+   "salary_min": 6000,
+   "salary_max": 10000,
+   "booking_fee": 49,
+   "monthly_fee": 299,
+   "features": [
+    "Verified helper",
+    "Free replacement",
+    "Fixed daily timing"
+   ]
+  },
+  {
+   "id": "d801a3f2-0c4d-4253-91d5-ed1e9f71015d",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "e7bb9a0d-cc98-4355-9d7f-63a7f5ff5c03",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "95b1cf5d-e600-43db-812e-06bbcc9785d9",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "15aa2aed-ef47-422b-bda2-1a9393d7aa2a",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "7f594497-4025-4d02-abe5-71a7b20b9933",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "24 hrs live-in",
+   "shift": "full_time_24h",
+   "hours_per_day": 24,
+   "salary_min": 12500,
+   "salary_max": 20000,
+   "booking_fee": 99,
+   "monthly_fee": 499,
+   "features": [
+    "Stays at your home",
+    "Police verified",
+    "Free replacement for 3 months"
+   ]
+  },
+  {
+   "id": "a6e6fb32-54a4-404c-adf7-2edfa548296d",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "ab2db41d-5a3a-4ef1-a334-eccc74f5db2f",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "3ecef866-ac0a-40d2-8ca5-482dee683f55",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "f76a2833-2fd2-4bd4-b04f-f450d6f024ed",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "97fe388c-1dde-495b-95eb-d0155d84be34",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "8fe734a3-9718-411c-a45b-f462dee5dfc5",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "4f29c5b2-4c4f-4dff-9370-5b59ad5341b0",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "d950b50b-4bed-43be-ab73-1fb8b2a7c7d4",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  },
+  {
+   "id": "e83a7989-d47b-4ba8-a92a-5b19271a35b1",
+   "service_id": "59f6287d-b5ba-42b6-baad-9b1d3c2e2799",
+   "city_id": "8d8da986-72ec-4e7c-a904-34b352d34711",
+   "name": "On-demand",
+   "shift": "on_demand",
+   "hours_per_day": 2,
+   "salary_min": 0,
+   "salary_max": 0,
+   "booking_fee": 149,
+   "monthly_fee": 0,
+   "features": [
+    "Helper in 60 minutes",
+    "Pay per visit",
+    "No monthly commitment"
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "question": "How do I book a helper?",
+   "answer": "Pick a service, choose your city and plan, fill in your details and pay the small booking fee. We share matching profiles within 24 hours.",
+   "service_id": null
+  },
+  {
+   "question": "What if I am not happy with the helper?",
+   "answer": "Request a free replacement from My Bookings at any time during your plan.",
+   "service_id": null
+  },
+  {
+   "question": "Are helpers verified?",
+   "answer": "Every helper goes through Aadhaar and police verification and a phone interview before joining.",
+   "service_id": null
+  },
+  {
+   "question": "Do you take a cut of the helper's salary?",
+   "answer": "No. You pay the helper directly; we only charge a booking fee and a small monthly platform fee.",
+   "service_id": null
+  }
+ ]
+}
